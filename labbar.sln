@@ -4,6 +4,8 @@ VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labb2", "labb2\labb2.csproj", "{8B993FF6-3153-8A64-FDB4-0CC7832EA7B1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labb3", "labb3\labb3.csproj", "{BDE9F00B-039C-D45F-9200-2C5A0DD22E1D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,11 +16,15 @@ Global
 		{8B993FF6-3153-8A64-FDB4-0CC7832EA7B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8B993FF6-3153-8A64-FDB4-0CC7832EA7B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8B993FF6-3153-8A64-FDB4-0CC7832EA7B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDE9F00B-039C-D45F-9200-2C5A0DD22E1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDE9F00B-039C-D45F-9200-2C5A0DD22E1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDE9F00B-039C-D45F-9200-2C5A0DD22E1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDE9F00B-039C-D45F-9200-2C5A0DD22E1D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {3481A504-CDD2-4D29-82E3-AB7B4897C883}
+		SolutionGuid = {9879712C-9A7F-4C3C-8AF6-3CD84AAEB899}
 	EndGlobalSection
 EndGlobal
